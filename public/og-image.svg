@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#1E2228"/>
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#262B33" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <circle cx="200" cy="360" r="85" fill="none" stroke="#F2F4F1" stroke-width="2.5"/>
+  <circle cx="420" cy="360" r="85" fill="none" stroke="#F2F4F1" stroke-width="2.5"/>
+  <path d="M270 260 L350 260 M310 260 L270 360 M310 260 L350 360 M200 360 L270 260 M420 360 L350 260" stroke="#E8B93A" stroke-width="4" stroke-linecap="round"/>
+
+  <text x="560" y="320" font-family="'Arial Narrow', 'Helvetica Neue', sans-serif" font-size="110" font-weight="700" fill="#F2F4F1">KLINT</text>
+  <text x="564" y="385" font-family="'Courier New', monospace" font-size="20" fill="#E8B93A" letter-spacing="8">BICYCLES — COPENHAGEN</text>
+
+  <text x="560" y="490" font-family="'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#A8AEB8">Steel frames, welded by hand since 1998.</text>
+  <text x="560" y="535" font-family="'Courier New', monospace" font-size="14" fill="#5E646E" letter-spacing="3">FREE SERVICE FOR LIFE · 100% WELDED IN-HOUSE</text>
+</svg>
