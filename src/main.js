@@ -94,7 +94,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Klint Cykler ApS · København</span>
+      <span class="footer-copy">© 2026 Klint Cykler ApS, København</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/klint" target="_blank" rel="noopener noreferrer" aria-label="Klint on GitHub">
         ${GH_ICON} temidayoxyz/klint
       </a>

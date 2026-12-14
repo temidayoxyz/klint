@@ -12,7 +12,7 @@
   --rule: #D5D9D5;
   --rule-dark: #333A44;
   --display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
-  --sans: 'Inter', 'Helvetica Neue', sans-serif;
+  --sans: 'Barlow Semi Condensed', 'Helvetica Neue', sans-serif;
   --max: 1240px;
   --pad: clamp(1.5rem, 4vw, 3.5rem);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -71,10 +71,9 @@ ul { list-style: none; }
 }
 
 .kicker {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--yellow);
   margin-bottom: 1rem;
 }
@@ -117,7 +116,6 @@ ul { list-style: none; }
   font-weight: 700;
   font-size: 1.5rem;
   letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: var(--paper);
 }
 
@@ -139,7 +137,6 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: #A8AEB8;
   transition: color 0.2s var(--ease);
   position: relative;
@@ -270,7 +267,7 @@ ul { list-style: none; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to top, rgba(21, 24, 29, 0.94) 0%, rgba(21, 24, 29, 0.35) 55%, rgba(21, 24, 29, 0.5) 100%);
+  background: rgba(21,24,29,0.78);
 }
 
 .hero-copy {
@@ -281,7 +278,6 @@ ul { list-style: none; }
 .hero-copy h1 {
   font-family: var(--display);
   font-weight: 700;
-  text-transform: uppercase;
   font-size: clamp(3rem, 8vw, 6rem);
   line-height: 0.95;
   letter-spacing: 0.01em;
@@ -290,9 +286,7 @@ ul { list-style: none; }
 }
 
 .hero-copy h1 em {
-  font-style: normal;
-  color: var(--yellow);
-}
+  font-style: italic; font-family: var(--display); }
 
 .hero-copy .lede {
   color: #C6CBCE;
@@ -314,9 +308,8 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   padding: 0.9rem 1.9rem;
-  transition: all 0.2s var(--ease);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-solid {
@@ -351,7 +344,6 @@ ul { list-style: none; }
 .section-head h2 {
   font-family: var(--display);
   font-weight: 700;
-  text-transform: uppercase;
   font-size: clamp(2rem, 4.5vw, 3.2rem);
   line-height: 1;
   letter-spacing: 0.01em;
@@ -371,7 +363,6 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--yellow);
   border-bottom: 2px solid var(--yellow);
   padding-bottom: 2px;
@@ -413,7 +404,7 @@ ul { list-style: none; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.5s var(--ease);
+  transition: transform 300ms var(--ease);
 }
 
 .bike-card:hover .bike-img img { transform: scale(1.04); }
@@ -424,7 +415,7 @@ ul { list-style: none; }
   left: 0.9rem;
   background: var(--graphite);
   color: var(--yellow);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.12em;
   padding: 0.35rem 0.7rem;
@@ -433,10 +424,9 @@ ul { list-style: none; }
 .bike-body { padding: 1.4rem; }
 
 .bike-type {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--yellow);
   margin-bottom: 0.3rem;
 }
@@ -444,7 +434,6 @@ ul { list-style: none; }
 .bike-body h3 {
   font-family: var(--display);
   font-weight: 700;
-  text-transform: uppercase;
   font-size: 1.7rem;
   line-height: 1;
   margin-bottom: 0.4rem;
@@ -479,7 +468,6 @@ ul { list-style: none; }
 .workshop-copy h2 {
   font-family: var(--display);
   font-weight: 700;
-  text-transform: uppercase;
   font-size: clamp(2rem, 4vw, 3rem);
   line-height: 1;
   letter-spacing: 0.01em;
@@ -544,7 +532,6 @@ ul { list-style: none; }
 .steel-copy h2 {
   font-family: var(--display);
   font-weight: 700;
-  text-transform: uppercase;
   font-size: clamp(2rem, 4vw, 3rem);
   line-height: 1;
   letter-spacing: 0.01em;
@@ -599,7 +586,6 @@ ul { list-style: none; }
   font-size: 0.76rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--ink-mute);
 }
 
@@ -630,7 +616,7 @@ ul { list-style: none; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to right, rgba(21, 24, 29, 0.94) 0%, rgba(21, 24, 29, 0.55) 60%, rgba(21, 24, 29, 0.3) 100%);
+  background: rgba(21,24,29,0.78);
 }
 
 .band-copy {
@@ -643,7 +629,6 @@ ul { list-style: none; }
 .band-copy h2 {
   font-family: var(--display);
   font-weight: 700;
-  text-transform: uppercase;
   font-size: clamp(2.2rem, 5vw, 3.8rem);
   line-height: 1;
   margin-bottom: 1rem;
@@ -669,7 +654,6 @@ ul { list-style: none; }
 .cta-panel h2 {
   font-family: var(--display);
   font-weight: 700;
-  text-transform: uppercase;
   font-size: clamp(2.2rem, 4.5vw, 3.4rem);
   line-height: 1;
   color: var(--paper);
@@ -705,7 +689,6 @@ ul { list-style: none; }
 .footer-brand {
   font-family: var(--display);
   font-weight: 700;
-  text-transform: uppercase;
   font-size: 1.5rem;
   letter-spacing: 0.06em;
   color: var(--paper);
@@ -720,10 +703,9 @@ ul { list-style: none; }
 }
 
 .footer-col h4 {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: #8A909A;
   margin-bottom: 1.1rem;
 }
@@ -781,7 +763,7 @@ ul { list-style: none; }
 .rv {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+  transition: opacity 300ms var(--ease), transform 300ms var(--ease);
 }
 
 .rv.in { opacity: 1; transform: none; }
@@ -794,13 +776,11 @@ ul { list-style: none; }
 
 .page-hero {
   padding: calc(66px + clamp(3rem, 6vw, 5rem)) 0 clamp(2rem, 4vw, 3rem);
-  border-bottom: 1px solid var(--rule);
 }
 
 .page-hero h1 {
   font-family: var(--display);
   font-weight: 700;
-  text-transform: uppercase;
   font-size: clamp(2.4rem, 6vw, 4.2rem);
   line-height: 1;
   letter-spacing: 0.01em;
@@ -833,10 +813,9 @@ ul { list-style: none; }
 }
 
 .bike-row .btype {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--yellow);
   margin-bottom: 0.3rem;
 }
@@ -844,7 +823,6 @@ ul { list-style: none; }
 .bike-row h3 {
   font-family: var(--display);
   font-weight: 700;
-  text-transform: uppercase;
   font-size: 1.7rem;
   line-height: 1;
   margin-bottom: 0.35rem;
@@ -891,7 +869,6 @@ ul { list-style: none; }
 .wshop-grid h2 {
   font-family: var(--display);
   font-weight: 700;
-  text-transform: uppercase;
   font-size: clamp(1.9rem, 4vw, 2.8rem);
   line-height: 1;
   margin-bottom: 1rem;
@@ -927,10 +904,9 @@ ul { list-style: none; }
 }
 
 .contact-info dt {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--ink-mute);
 }
 
@@ -950,10 +926,9 @@ ul { list-style: none; }
 
 .contact-form label {
   display: block;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--ink-mute);
   margin-bottom: 0.45rem;
 }
@@ -973,7 +948,7 @@ ul { list-style: none; }
 .contact-form input:focus,
 .contact-form textarea:focus,
 .contact-form select:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--yellow);
 }
 
