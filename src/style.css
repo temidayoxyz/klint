@@ -945,3 +945,103 @@ ul { list-style: none; }
 .contact-form textarea { min-height: 130px; resize: vertical; }
 
 .form-note { font-size: 0.78rem; color: var(--ink-mute); }
+
+/* ── Homepage hero redesign (home-hero only) ── */
+
+.home-hero {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding-top: 66px;
+  background: var(--paper);
+  overflow: visible;
+}
+
+.home-hero::after { display: none; }
+
+.home-hero .hero-copy {
+  order: 1;
+  padding-top: clamp(2rem, 5vw, 4rem);
+  padding-bottom: clamp(1.75rem, 4vw, 3rem);
+}
+
+.home-hero .hero-copy h1 {
+  color: var(--graphite);
+  font-size: clamp(3rem, 7.5vw, 5.6rem);
+  max-width: 12ch;
+}
+
+.home-hero .hero-copy .lede {
+  color: var(--ink-soft);
+  margin-top: 1.25rem;
+  max-width: 52ch;
+}
+
+.home-hero .hero-actions { margin-top: 2rem; }
+
+.home-hero .btn-ghost {
+  border: 1px solid var(--graphite);
+  color: var(--graphite);
+}
+
+.home-hero .btn-ghost:hover {
+  border-color: var(--graphite);
+  background: rgba(30, 34, 40, 0.08);
+}
+
+.home-hero .hero-specs {
+  order: 2;
+  background: var(--graphite-deep);
+}
+
+.home-hero .hero-specs-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.home-hero .spec {
+  padding: 1.1rem 1.25rem 1.2rem;
+}
+
+.home-hero .spec + .spec { border-left: 1px solid var(--rule-dark); }
+
+.home-hero .spec strong {
+  display: block;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1.7rem;
+  line-height: 1.05;
+  color: var(--yellow);
+}
+
+.home-hero .spec span {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: #C6CBCE;
+}
+
+.home-hero .hero-media {
+  order: 3;
+  position: relative;
+  inset: auto;
+  z-index: auto;
+  height: clamp(230px, 38vh, 400px);
+}
+
+.home-hero .hero-media img {
+  filter: none;
+  object-position: center 58%;
+}
+
+@media (max-width: 700px) {
+  .home-hero .hero-specs-row { grid-template-columns: 1fr 1fr; }
+
+  .home-hero .spec:nth-child(3) { border-left: none; }
+
+  .home-hero .spec:nth-child(n + 3) { border-top: 1px solid var(--rule-dark); }
+
+  .home-hero .hero-media { height: 220px; }
+}
